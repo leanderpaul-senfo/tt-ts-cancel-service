@@ -1,14 +1,12 @@
-package cancel.domain;
+package cancel.entity;
 
-public class GetAccountByIdResult {
+public class VerifyResult {
 
     private boolean status;
 
     private String message;
 
-    private Account account;
-
-    public GetAccountByIdResult() {
+    public VerifyResult() {
         //Default Constructor
     }
 
@@ -26,13 +24,5 @@ public class GetAccountByIdResult {
 
     public void setMessage(String message) {
         this.message = message;
-    }
-
-    public Account getAccount() {
-        return account;
-    }
-
-    public void setAccount(Account account) {
-        this.account = account;
     }
 }

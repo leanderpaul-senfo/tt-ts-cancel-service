@@ -1,4 +1,4 @@
-package cancel.domain;
+package cancel.entity;
 
 
 public class DrawBackInfo {

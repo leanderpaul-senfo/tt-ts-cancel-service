@@ -1,14 +1,12 @@
-package cancel.domain;
+package cancel.entity;
 
-public class GetOrderResult {
+public class CancelOrderResult {
 
     private boolean status;
 
     private String message;
 
-    private Order order;
-
-    public GetOrderResult() {
+    public CancelOrderResult() {
         //Default Constructor
     }
 
@@ -26,13 +24,5 @@ public class GetOrderResult {
 
     public void setMessage(String message) {
         this.message = message;
-    }
-
-    public Order getOrder() {
-        return order;
-    }
-
-    public void setOrder(Order order) {
-        this.order = order;
     }
 }

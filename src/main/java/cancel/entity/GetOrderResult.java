@@ -1,12 +1,16 @@
-package cancel.domain;
+package cancel.entity;
 
-public class ChangeOrderResult {
+public class GetOrderResult {
 
     private boolean status;
 
     private String message;
 
     private Order order;
+
+    public GetOrderResult() {
+        //Default Constructor
+    }
 
     public boolean isStatus() {
         return status;
